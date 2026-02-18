@@ -7,7 +7,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=natwarbhai&label=Profile%20views&color=0e75b6&style=flat" alt="natwarbhai" /> </p>
 
-- 🌱 I’m currently learning- **Agentic AI**
+- 🌱 I’m currently learning - **Agentic AI**
 
 - 📫 How to reach me- **vivek08152022@gmail.com .**
 
