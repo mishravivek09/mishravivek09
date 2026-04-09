@@ -41,7 +41,6 @@ export const Contact: React.FC = () => {
 
 
     try {
-      const fakeToken = "test-token";
 
       const response = await fetch('https://api.pixnzip.com/contact', {
         method: 'POST',
