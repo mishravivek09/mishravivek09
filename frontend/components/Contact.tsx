@@ -52,7 +52,7 @@ export const Contact: React.FC = () => {
           name: formData.name,
           email: formData.email,
           message: formData.message,
-          token: fakeToken,
+          token: captchaToken,
         }),
       });
 
